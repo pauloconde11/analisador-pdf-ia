@@ -1,3 +1,4 @@
+
 # 📄 Analisador de Documentos com IA
 
 Este projeto é uma API desenvolvida em **FastAPI** que permite a analistas de negócio fazer perguntas sobre relatórios em PDF e obter insights estruturados automaticamente.
@@ -41,6 +42,14 @@ Outro ponto importante é o baixo tempo de resposta, tornando-o ideal para APIs 
 - Conversão (Dólar a ~R$ 5,00): ~R$ 0,005 por documento processado.
 
 - Escala (1.000 documentos): ~$1,08.
+
+### Imagens do projeto
+
+<img width="296" height="355" alt="Captura de tela 2026-05-11 194929" src="https://github.com/user-attachments/assets/9d20c2fa-02eb-4208-a2ab-c088c91781f0" />
+<img width="1919" height="944" alt="Captura de tela 2026-05-11 193341" src="https://github.com/user-attachments/assets/18a6559a-e8f8-4d84-9ae5-74109ce0a8ce" />
+<img width="1418" height="779" alt="Captura de tela 2026-05-11 193032" src="https://github.com/user-attachments/assets/2ed13a42-8638-46da-86da-c1e66b7a2cc8" />
+<img width="1416" height="650" alt="Captura de tela 2026-05-11 193048" src="https://github.com/user-attachments/assets/b3296209-011f-4a54-8d7e-9d8bc8bfe10e" />
+
 
 ---
 
