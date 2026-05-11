@@ -34,6 +34,14 @@ Isso garante que as respostas retornem no formato estruturado esperado, reduzind
 
 Outro ponto importante é o baixo tempo de resposta, tornando-o ideal para APIs síncronas.
 
+### Custo Total
+
+- Por Documento (10 páginas): ~$0,00108 (cerca de um décimo de centavo de dólar).
+
+- Conversão (Dólar a ~R$ 5,00): ~R$ 0,005 por documento processado.
+
+- Escala (1.000 documentos): ~$1,08.
+
 ---
 
 # ▶️ Como Executar
