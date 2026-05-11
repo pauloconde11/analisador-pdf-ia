@@ -1,0 +1,22 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Chaves e Configurações Locais
+.env
+
+# Arquivos de Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+
+# Pastas de IDEs e SO (Opcional, mas recomendado)
+.vscode/
+.idea/
+.DS_Store
