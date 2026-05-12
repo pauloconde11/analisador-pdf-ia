@@ -119,23 +119,6 @@ http://127.0.0.1:8000/docs
 
 ---
 
-# 📦 Publicação do Projeto
-
-O último passo é subir o código para um repositório Git público.
-
-Exemplo com GitHub:
-
-```bash
-git init
-git add .
-git commit -m "feat: projeto inicial"
-git branch -M main
-git remote add origin https://github.com/seu-usuario/analisador-pdf-ia.git
-git push -u origin main
-```
-
----
-
 # 📌 Estrutura Esperada do Projeto
 
 ```text
